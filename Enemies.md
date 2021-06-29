@@ -12,7 +12,7 @@ You're most welcome to discuss enemy design & balance in the project's home: [Wo
 Here are the console commands to spawn Shades' enemies to fight with:
 
 
-- #### Type in ONLY the text provided below. spawn(enemyName) will NOT work!
+- #### Type in ONLY the text provided below. ⠀spawn(enemyName) will NOT work!
 ⠀
 ⠀
 
