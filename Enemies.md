@@ -19,7 +19,7 @@ Here are the console commands to spawn Shades' enemies to fight with:
 ⠀
 ⠀
 ## Lion Witchers
-Level 5-15 Regular & Guardian (Early Game)
+Level 5-15 Regular & Elite (Early Game)
 - alion1⠀⠀⠀⠀|||⠀⠀⠀⠀xlion1
 - alion2⠀⠀⠀⠀|||⠀⠀⠀⠀xlion2
 - alion3⠀⠀⠀⠀|||⠀⠀⠀⠀xlion3
@@ -30,7 +30,7 @@ Level 5-15 Regular & Guardian (Early Game)
 - alion8⠀⠀⠀⠀|||⠀⠀⠀⠀xlion8
 - alion9⠀⠀⠀⠀|||⠀⠀⠀⠀xlion9
 
-Level 20-30 Regular & Guardian (Mid Game)
+Level 20-30 Regular & Elite (Mid Game)
 - blion1⠀⠀⠀⠀|||⠀⠀⠀⠀ylion1
 - blion2⠀⠀⠀⠀|||⠀⠀⠀⠀ylion2
 - blion3⠀⠀⠀⠀|||⠀⠀⠀⠀ylion3
@@ -41,7 +41,7 @@ Level 20-30 Regular & Guardian (Mid Game)
 - blion8⠀⠀⠀⠀|||⠀⠀⠀⠀ylion8
 - blion9⠀⠀⠀⠀|||⠀⠀⠀⠀ylion9
 
-Level 30-50 Regular & Guardian (Late Game)
+Level 30-50 Regular & Elite (Late Game)
 - clion1⠀⠀⠀⠀|||⠀⠀⠀⠀zlion1
 - clion2⠀⠀⠀⠀|||⠀⠀⠀⠀zlion2
 - clion3⠀⠀⠀⠀|||⠀⠀⠀⠀zlion3
@@ -55,7 +55,7 @@ Level 30-50 Regular & Guardian (Late Game)
 ⠀ ⠀
 ⠀ ⠀
 ## Hunters
-Level 5-15 Regular & Guardian (Early Game)
+Level 5-15 Regular & Elite (Early Game)
 - ahunter1⠀⠀⠀⠀|||⠀⠀⠀⠀xhunter1
 - ahunter2⠀⠀⠀⠀|||⠀⠀⠀⠀xhunter2
 - ahunter3⠀⠀⠀⠀|||⠀⠀⠀⠀xhunter3
@@ -64,7 +64,7 @@ Level 5-15 Regular & Guardian (Early Game)
 - ahunter6⠀⠀⠀⠀|||⠀⠀⠀⠀xhunter6
 - ahunter7⠀⠀⠀⠀|||⠀⠀⠀⠀xhunter7
 
-Level 20-30 Regular & Guardian (Mid Game)
+Level 20-30 Regular & Elite (Mid Game)
 - bhunter1⠀⠀⠀⠀|||⠀⠀⠀⠀yhunter1
 - bhunter2⠀⠀⠀⠀|||⠀⠀⠀⠀yhunter2
 - bhunter3⠀⠀⠀⠀|||⠀⠀⠀⠀yhunter3
@@ -73,7 +73,7 @@ Level 20-30 Regular & Guardian (Mid Game)
 - bhunter6⠀⠀⠀⠀|||⠀⠀⠀⠀yhunter6
 - bhunter7⠀⠀⠀⠀|||⠀⠀⠀⠀yhunter7
 
-Level 30-50 Regular & Guardian (Late Game)
+Level 30-50 Regular & Elite (Late Game)
 - chunter1⠀⠀⠀⠀|||⠀⠀⠀⠀zhunter1
 - chunter2⠀⠀⠀⠀|||⠀⠀⠀⠀zhunter2
 - chunter3⠀⠀⠀⠀|||⠀⠀⠀⠀zhunter3
@@ -96,6 +96,10 @@ Level 20-30 (Mid Game)
 Level 30-50 (Late Game)
 - cfallen1
 - cfallen2
+
+Level 30-50 Elite (Late Game)
+- legolas
+- a10warthog
 ⠀
 ⠀
 ⠀
@@ -127,7 +131,7 @@ Level 30-50 (Late Game)
 - csorc1
 - csorc2
 
-Level 30-50 Guardian (Late Game)
+Level 30-50 Elite (Late Game)
 - xsorc1
 - xsorc2
 
