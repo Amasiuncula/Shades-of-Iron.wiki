@@ -1,6 +1,6 @@
 Thanks to
-https://www.nexusmods.com/users/50259721 - JohnnoirAtlas619
-https://www.nexusmods.com/users/5271398  - Overex
+- https://www.nexusmods.com/users/50259721 - JohnnoirAtlas619
+- https://www.nexusmods.com/users/5271398  - Overex
 
 FOR THOSE WHO WANT TO ADD THIS INTO AMM MOD:
 
