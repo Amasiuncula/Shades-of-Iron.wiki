@@ -1,6 +1,10 @@
 # The enemies aren't placed in the world, yet.
 ## We're still working on balance & AI. But you can spawn them through console!
 
+You're most welcome to discuss enemy design & balance in the project's home: [Wolven Workshop](https://discord.gg/xPBgHs42Cb) discord server.
+⠀
+⠀
+
 **Shades' enemies use a custom, mixed moveset. They are the ultimate foe if you seek challenge.**
 
 Here are the console commands to spawn Shades' enemies to fight with:
@@ -10,6 +14,8 @@ Here are the console commands to spawn Shades' enemies to fight with:
 ⠀
 ⠀
 
+⠀
+⠀
 ## Lion Witchers
 Level 5-15 Regular & Guardian (Early Game)
 - alion1⠀⠀⠀⠀|||⠀⠀⠀⠀xlion1
@@ -126,5 +132,5 @@ Level 30-50 Guardian (Late Game)
 
 
 
-You're most welcome to discuss enemy design & balance in the project's home: [Wolven Workshop](https://discord.gg/xPBgHs42Cb) discord server.
+
 
