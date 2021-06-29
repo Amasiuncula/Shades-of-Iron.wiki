@@ -41,8 +41,9 @@ Level 30-50 Regular & Guardian (Late Game)
 - clion7⠀⠀⠀⠀|||⠀⠀⠀⠀zlion7
 - clion8⠀⠀⠀⠀|||⠀⠀⠀⠀zlion8
 - clion9⠀⠀⠀⠀|||⠀⠀⠀⠀zlion9
-⠀
-⠀
+⠀ ⠀
+⠀ ⠀
+⠀ ⠀
 ## Hunters
 Level 5-15 Regular & Guardian (Early Game)
 - ahunter1⠀⠀⠀⠀|||⠀⠀⠀⠀xhunter1
@@ -70,8 +71,55 @@ Level 30-50 Regular & Guardian (Late Game)
 - chunter5⠀⠀⠀⠀|||⠀⠀⠀⠀zhunter5
 - chunter6⠀⠀⠀⠀|||⠀⠀⠀⠀zhunter6
 - chunter7⠀⠀⠀⠀|||⠀⠀⠀⠀zhunter7
+⠀ ⠀
+⠀ ⠀
+⠀ ⠀
+## Fallen
+Level 5-15 (Early Game)
+- fallen1
+- fallen2
 
+Level 20-30 (Mid Game)
+- bfallen1
+- bfallen2
 
+Level 30-50 (Late Game)
+- cfallen1
+- cfallen2
+⠀
+⠀
+⠀
+## Evolved
+Level 5-15 (Early Game)
+- boss1
+- boss2
+
+Level 20-30 (Mid Game)
+- bboss1
+- bboss2
+
+Level 30-50 (Late Game)
+- cboss1
+- cboss2
+⠀
+⠀
+⠀
+## Sorceress
+Level 5-15 (Early Game)
+- asorc1
+- asorc2
+
+Level 20-30 (Mid Game)
+- bsorc1
+- bsorc2
+
+Level 30-50 (Late Game)
+- csorc1
+- csorc2
+
+Level 30-50 Guardian (Late Game)
+- xsorc1
+- xsorc2
 
 
 
