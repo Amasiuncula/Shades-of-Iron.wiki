@@ -29,7 +29,10 @@ chestGearArray.PushBack("dlc\dlc_shadesofiron\data\items\armour\hunter\t_01_hunt
 
 ...as the new last line. That's why you copied the enitre .w2ent line from step 2.
 
+
+
 5. Final part
+
 Go to The Witcher 3\bin\config\r4game\user_config_matrix\pc\AMM.xml
 
 Scroll down to the appropriate category and, again, copy and paste, but change the "id" and "value" so it doesn't have repeated numbers. Again, with the example, because I added the Bloodborne Hunter chest gear, I would go to the Witcher chest gear category, go all the way to the end of the list, and add in a new line with a new id and value number that comes after the previous one. This is so that when you go into the AMM menu in-game, you can actually select the item. Addtionally, give it an appropriate name so you can recognize it when searching for it in the AMM menu. You will understand everything I just said once you see inside the AMM.xml file.
