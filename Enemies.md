@@ -2,8 +2,10 @@
 ## We're still working on balance & AI. But you can spawn them through console!
 
 You're most welcome to discuss enemy design & balance in the project's home: [Wolven Workshop](https://discord.gg/xPBgHs42Cb) discord server.
-⠀
-⠀
+⠀⠀⠀⠀ ⠀
+
+⠀ ⠀ 
+ ⠀⠀ ⠀⠀⠀ ⠀ ⠀
 
 **Shades' enemies use a custom, mixed moveset. They are the ultimate foe if you seek challenge.**
 
