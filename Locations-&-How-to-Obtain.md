@@ -27,6 +27,7 @@ Inside the tomb, right after the first wraith encounter.
  
  
 ### Sithis Blade
+ 
 ![](https://live.staticflickr.com/65535/51322010298_084ff96fc3_b.jpg)
  
 On the ruined bridge. Can be accessed from the camp.
@@ -39,12 +40,14 @@ On the ruined bridge. Can be accessed from the camp.
 
 
 # Velen & Novigrad
-
-
-[b][font=Verdana][size=6][u]
-Blood Hunter's Set[/u][/size][/font][/b]
-[img]https://i.ibb.co/xHjc8Mt/bloodhuntermap.png[/img]
-[color=#ffff00][size=4]Inside Henryk's basement.[/size][/color]
+ 
+ 
+ 
+### Blood Hunter's Set
+ 
+![](https://live.staticflickr.com/65535/51321817061_4d18cbfc1b_b.jpg)
+ 
+Inside Henryk's basement.
 
 
 
