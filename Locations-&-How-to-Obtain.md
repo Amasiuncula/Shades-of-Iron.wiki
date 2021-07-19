@@ -88,58 +88,74 @@ Located near the Lighthouse. Below the stairs.
 
 
 
-Kara Vampire Set
-https://i.ibb.co/dKjXB9L/karamap.png
+### Kara Vampire Set
+ 
+![](https://live.staticflickr.com/65535/51321843101_49d7cc41f7_b.jpg)
+ 
 Part of quest - Mystery of Byways Murders
 
 
 
 
-Taifeng Set
-https://i.ibb.co/W5CS6CV/taifengmap.png
+### Taifeng Set
+ 
+![](https://live.staticflickr.com/65535/51322561984_daf5c329b6_b.jpg)
+ 
 Inside the cave.
 
 
 
 
 
-Revenant Set
-https://i.ibb.co/T1fbPYB/witcher3-2020-11-09-17-58-59.png
+### Revenant Set
+ 
+![](https://live.staticflickr.com/65535/51322044933_7e15971a19_b.jpg)
+ 
 Inside the knight hideout. Custom marker points the hideout entrance. Player location is chest location.
 
 
 
 
-Lionhunter Set
-https://i.ibb.co/PzyCfr0/lionhunterarmormap.png
+### Lionhunter Set
+ 
+![](https://live.staticflickr.com/65535/51321846361_4db1e176dd_b.jpg)
+ 
 Inside the basement of crones' hut.
 
 
 
 
 
-Hitokiri Set
-https://i.ibb.co/p2zY6LL/viperarmormap.png
+### Hitokiri Set
+ 
+![](https://live.staticflickr.com/65535/51321111317_408e0f0de7_b.jpg)
+ 
 Top of the tower.
 
 
 
-Oblivion
-https://i.ibb.co/LQSqc1Q/witcher3-2020-11-09-17-52-48.png
+### Oblivion
+ 
+![](https://live.staticflickr.com/65535/51322847905_2d8c40fbf8_b.jpg)
+ 
 Deep inside the cave below the great tree. Near the candles.
 
 
 
-Bloodletter
-https://i.ibb.co/hgGXCHL/witcher3-2020-11-10-11-41-09.png
+### Bloodletter
+ 
+![](https://live.staticflickr.com/65535/51322849330_6e6486de7f_b.jpg)
+ 
 Inside the ruins behind the illusory wall. Head straight once you enter.
 
 
 
 
 
-Oathblade
+### Oathblade
+ 
 https://i.ibb.co/YpxDfbJ/witcher3-2020-11-09-17-55-45.png
+ 
 Inside the ruined stables. Nearby Peacekeeper.
 
 
