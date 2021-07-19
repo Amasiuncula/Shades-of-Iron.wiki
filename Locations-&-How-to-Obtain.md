@@ -154,7 +154,7 @@ Inside the ruins behind the illusory wall. Head straight once you enter.
 
 ### Oathblade
  
-https://i.ibb.co/YpxDfbJ/witcher3-2020-11-09-17-55-45.png
+![](https://live.staticflickr.com/65535/51322051978_209dc499d0_b.jpg)
  
 Inside the ruined stables. Nearby Peacekeeper.
 
@@ -165,40 +165,50 @@ Inside the ruined stables. Nearby Peacekeeper.
 
 
 
-Cursed Khopesh
-https://i.ibb.co/NyvFGd9/witcher3-2020-11-09-18-06-01.png
+### Cursed Khopesh
+ 
+![](https://live.staticflickr.com/65535/51322574939_12762509d6_b.jpg)
+ 
 Inside the house where painters are nearby. First floor.
 
 
 
 
 
-Icarus' Tears
-https://i.ibb.co/F00FDcw/icarustearsmap.png
+### Icarus' Tears
+ 
+![](https://live.staticflickr.com/65535/51321857786_75ccfa171b_b.jpg)
+ 
 Inside the wood debris.
 
 
 
 
 
-Peacekeeper
-https://i.ibb.co/wLSGTy0/witcher3-2020-11-09-18-15-00.png
-Inside the abandoned house. Nearby Rakuyo.
+### Peacekeeper
+ 
+![](https://live.staticflickr.com/65535/51322857115_ef3649b89c_b.jpg)
+ 
+Inside the abandoned house. Nearby Rakuyo loot.
 
 
 
 
 
-Hades' Grasp
-https://i.ibb.co/8bqSqgT/hadesgraspmap.png
+### Hades' Grasp
+ 
+![](https://live.staticflickr.com/65535/51322061093_b9aa2b9222_b.jpg)
+ 
 Nearby the boat debris.
 
 
 
 
 
-Graveripper
-https://i.ibb.co/VV6HKs2/graverippermap.png
+### Graveripper
+ 
+![](https://live.staticflickr.com/65535/51322062303_56e791cf78_b.jpg)
+ 
 Inside the little cave.
 
 
@@ -206,8 +216,10 @@ Inside the little cave.
 
 
 
-Ejder
-https://i.ibb.co/CsCYwXH/ejderblademap.png
+### Ejder
+ 
+![](https://live.staticflickr.com/65535/51321863926_0716be87ed_b.jpg)
+ 
 Balcony. Top floor.
 
 
