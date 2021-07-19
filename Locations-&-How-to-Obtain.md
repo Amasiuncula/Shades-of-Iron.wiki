@@ -88,114 +88,39 @@ Located near the Lighthouse. Below the stairs.
 
 
 
-[size=6][b][u]Kara Vampire Set[/u][/b][/size]
-[img]https://i.ibb.co/dKjXB9L/karamap.png[/img]
-[color=#ffff00][size=4]Part of quest - Mystery of Byways Murders[/size][/color]
+Kara Vampire Set
+https://i.ibb.co/dKjXB9L/karamap.png
+Part of quest - Mystery of Byways Murders
 
 
 
 
-[b][u][size=6]Taifeng Set[/size][/u][/b]
-[img]https://i.ibb.co/W5CS6CV/taifengmap.png[/img]
-[color=#ffff00][size=4]Inside the cave.[/size][/color]
+Taifeng Set
+https://i.ibb.co/W5CS6CV/taifengmap.png
+Inside the cave.
 
 
 
 
 
-[b][u][size=6]Revenant Set[/size][/u][/b]
-[img]https://i.ibb.co/T1fbPYB/witcher3-2020-11-09-17-58-59.png[/img]
+Revenant Set
+https://i.ibb.co/T1fbPYB/witcher3-2020-11-09-17-58-59.png
 Inside the knight hideout. Custom marker points the hideout entrance. Player location is chest location.
 
 
 
 
-
-[size=6][u][b]Lionhunter Set[/b][/u][/size]
-[img]https://i.ibb.co/PzyCfr0/lionhunterarmormap.png[/img]
-[color=#ffff00][size=4]Inside the basement of crones' hut.[/size][/color]
-
+Lionhunter Set
+https://i.ibb.co/PzyCfr0/lionhunterarmormap.png
+Inside the basement of crones' hut.
 
 
 
 
-[u][b][size=6]Hitokiri Set[/size][/b][/u]
-[img]https://i.ibb.co/p2zY6LL/viperarmormap.png[/img]
+
+Hitokiri Set
+https://i.ibb.co/p2zY6LL/viperarmormap.png
 Top of the tower.
-
-
-
-
-[u][b][font=Verdana][size=6]-------------Skellige Isles-------------[/size][/font][/b][/u]
-
-
-
-
-[b][u][size=6]Bismarck Knight Set[/size][/u][/b]
-[img]https://i.ibb.co/TqVwsZ6/witcher3-2020-11-10-12-28-50.png[/img]
-Deep inside. Before the huge painting. Near Heavenspire.
-
-
-
-Old Hunter Set
-[img]https://i.ibb.co/qkKq7Qq/witcher3-2020-11-10-16-16-54.png[/img]
-Inside the cave, right at where you encounter two gargoyles.
-
-
-
-
-[size=6][b][u]Berserker's Set[/u][/b][/size]
-[img]https://i.ibb.co/sJZZdDJ/witcher3-2020-11-10-12-45-24.png[/img]
-[color=#ffff00][size=4]Deep inside the cave, accessible from the trapdoor.[/size][/color]
-
-
-
-[size=6][u][b]
-Fallen Knight Set[/b][/u][/size]
-[img]https://i.ibb.co/n1MLHPH/witcher3-2020-11-10-12-37-19.png[/img]
-Under the settlement. Crumbling tower, hallway, then the balcony. Can not be accessed from the waters.
-
-
-
-
-[b][size=6]Faraam Warlord Set[/size][/b]
-[img]https://i.ibb.co/1T42fby/witcher3-2020-11-10-16-20-45.png[/img]
-Deep inside the cave.
-
-
-
-[b][u][size=6]Stalker's Set[/size][/u][/b]
-[img]https://i.ibb.co/sJPKvVT/undertakerarmormap.png[/img]
-Near the broken buildings.
-
-
-
-[b][u][font=Verdana][size=6]------------Tir Na Lia------------[/size][/font][/u][/b]
-
-
-
-
-[b][u][size=6]Realmdrifter Knight Set[/size][/u][/b]
-[img]https://i.ibb.co/CmgJyVx/witcher3-2020-11-10-16-42-26.png[/img]
-[color=#ffff00][size=3]Located in front of the statue.[/size][/color]
-
-
-
-[size=6][b][u]
-[b][u]                                          [/u][/b]WEAPONS                                          
-[/u][/b][/size]
-
-
-[font=Verdana][size=6][u][b]------White Orchard------[/b][/u][/size][/font]
-
-
-
-
-
-
-[font=Verdana][size=6][b][u]-----VELEN & NOVIGRAD-----[/u][/b][/size][/font]
-
-
 
 
 
@@ -383,7 +308,7 @@ Inside this particular house.
 
 [b][u][size=6]Hellspire[/size][/u][/b]
 [img]https://i.ibb.co/txrYVk7/hellspiremap.png[/img]
-Basement of the horrific house. Blood dripping nearby.
+Basement of the house. Blood dripping nearby.
 
 
 
@@ -464,6 +389,80 @@ Inside the cave. Nearby the candles.
 [b][u][size=6]Voidblade[/size][/u][/b]
 [img]https://i.ibb.co/RHJ4PQ2/witcher3-2020-11-10-16-32-10.png[/img]
 Inside the cave. Surrounded by endrega.
+
+
+
+
+
+[u][b][font=Verdana][size=6]-------------Skellige Isles-------------[/size][/font][/b][/u]
+
+
+
+
+[b][u][size=6]Bismarck Knight Set[/size][/u][/b]
+[img]https://i.ibb.co/TqVwsZ6/witcher3-2020-11-10-12-28-50.png[/img]
+Deep inside. Before the huge painting. Near Heavenspire.
+
+
+
+Old Hunter Set
+[img]https://i.ibb.co/qkKq7Qq/witcher3-2020-11-10-16-16-54.png[/img]
+Inside the cave, right at where you encounter two gargoyles.
+
+
+
+
+[size=6][b][u]Berserker's Set[/u][/b][/size]
+[img]https://i.ibb.co/sJZZdDJ/witcher3-2020-11-10-12-45-24.png[/img]
+[color=#ffff00][size=4]Deep inside the cave, accessible from the trapdoor.[/size][/color]
+
+
+
+[size=6][u][b]
+Fallen Knight Set[/b][/u][/size]
+[img]https://i.ibb.co/n1MLHPH/witcher3-2020-11-10-12-37-19.png[/img]
+Under the settlement. Crumbling tower, hallway, then the balcony. Can not be accessed from the waters.
+
+
+
+
+[b][size=6]Faraam Warlord Set[/size][/b]
+[img]https://i.ibb.co/1T42fby/witcher3-2020-11-10-16-20-45.png[/img]
+Deep inside the cave.
+
+
+
+[b][u][size=6]Stalker's Set[/size][/u][/b]
+[img]https://i.ibb.co/sJPKvVT/undertakerarmormap.png[/img]
+Near the broken buildings.
+
+
+
+[b][u][font=Verdana][size=6]------------Tir Na Lia------------[/size][/font][/u][/b]
+
+
+
+
+[b][u][size=6]Realmdrifter Knight Set[/size][/u][/b]
+[img]https://i.ibb.co/CmgJyVx/witcher3-2020-11-10-16-42-26.png[/img]
+[color=#ffff00][size=3]Located in front of the statue.[/size][/color]
+
+
+
+[size=6][b][u]
+[b][u]                                          [/u][/b]WEAPONS                                          
+[/u][/b][/size]
+
+
+[font=Verdana][size=6][u][b]------White Orchard------[/b][/u][/size][/font]
+
+
+
+
+
+
+[font=Verdana][size=6][b][u]-----VELEN & NOVIGRAD-----[/u][/b][/size][/font]
+
 
 
 
