@@ -69,16 +69,20 @@ Inside sewers; accessible from outside of the city. Behind an illusion wall.
 
 
 
-[b][u][size=6]Unseen Hunter's Set[/size][/u][/b]
-[img]https://i.ibb.co/FsLZSyF/witcher3-2020-11-09-17-45-40.png[/img]
-[color=#ffff00][size=4]Inside one of the abandoned houses.[/size][/color]
+### Unseen Hunter's Set
+ 
+![](https://live.staticflickr.com/65535/51321825266_a5221dcca9_b.jpg)
+ 
+Inside one of the abandoned houses.
 
 
 
 
-[size=6][u][b]Crow-feathered Hunter Set (Killer Crow's)[/b][/u][/size]
-[img]https://i.ibb.co/1L8d6Xj/witcher3-2020-11-09-17-48-04.png[/img]
-[color=#ffff00][size=4]Located near the Lighthouse. Below the stairs.[/size][/color]
+### Crow-feathered Hunter Set
+ 
+![](https://live.staticflickr.com/65535/51321091437_b4ba660b01_b.jpg)
+ 
+Located near the Lighthouse. Below the stairs.
 
 
 
