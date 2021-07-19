@@ -124,22 +124,22 @@ Top of the tower.
 
 
 
-[size=6][u][b]Oblivion[/b][/u][/size]
-[img]https://i.ibb.co/LQSqc1Q/witcher3-2020-11-09-17-52-48.png[/img]
+Oblivion
+https://i.ibb.co/LQSqc1Q/witcher3-2020-11-09-17-52-48.png
 Deep inside the cave below the great tree. Near the candles.
 
 
 
-[b][size=6][u]Bloodletter[/u][/size][/b]
-[img]https://i.ibb.co/hgGXCHL/witcher3-2020-11-10-11-41-09.png[/img]
+Bloodletter
+https://i.ibb.co/hgGXCHL/witcher3-2020-11-10-11-41-09.png
 Inside the ruins behind the illusory wall. Head straight once you enter.
 
 
 
 
 
-[b][u][size=6]Oathblade[/size][/u][/b]
-[img]https://i.ibb.co/YpxDfbJ/witcher3-2020-11-09-17-55-45.png[/img]
+Oathblade
+https://i.ibb.co/YpxDfbJ/witcher3-2020-11-09-17-55-45.png
 Inside the ruined stables. Nearby Peacekeeper.
 
 
@@ -149,40 +149,40 @@ Inside the ruined stables. Nearby Peacekeeper.
 
 
 
-[u][b][size=6]Cursed Khopesh[/size][/b][/u]
-[img]https://i.ibb.co/NyvFGd9/witcher3-2020-11-09-18-06-01.png[/img]
+Cursed Khopesh
+https://i.ibb.co/NyvFGd9/witcher3-2020-11-09-18-06-01.png
 Inside the house where painters are nearby. First floor.
 
 
 
 
 
-[b][u][size=6]Icarus' Tears[/size][/u][/b]
-[img]https://i.ibb.co/F00FDcw/icarustearsmap.png[/img]
+Icarus' Tears
+https://i.ibb.co/F00FDcw/icarustearsmap.png
 Inside the wood debris.
 
 
 
 
 
-[b][u][size=6]Peacekeeper[/size][/u][/b]
-[img]https://i.ibb.co/wLSGTy0/witcher3-2020-11-09-18-15-00.png[/img]
+Peacekeeper
+https://i.ibb.co/wLSGTy0/witcher3-2020-11-09-18-15-00.png
 Inside the abandoned house. Nearby Rakuyo.
 
 
 
 
 
-[b][u][size=6]Hades' Grasp[/size][/u][/b]
-[img]https://i.ibb.co/8bqSqgT/hadesgraspmap.png[/img]
+Hades' Grasp
+https://i.ibb.co/8bqSqgT/hadesgraspmap.png
 Nearby the boat debris.
 
 
 
 
 
-[b][u][size=6]Graveripper[/size][/u][/b]
-[img]https://i.ibb.co/VV6HKs2/graverippermap.png[/img]
+Graveripper
+https://i.ibb.co/VV6HKs2/graverippermap.png
 Inside the little cave.
 
 
@@ -190,8 +190,8 @@ Inside the little cave.
 
 
 
-[b][u][size=6]Ejder[/size][/u][/b]
-[img]https://i.ibb.co/CsCYwXH/ejderblademap.png[/img]
+Ejder
+https://i.ibb.co/CsCYwXH/ejderblademap.png
 Balcony. Top floor.
 
 
@@ -199,8 +199,8 @@ Balcony. Top floor.
 
 
 
-[b][u][size=6]Dragonbane[/size][/u][/b]
-[img]https://i.ibb.co/DzJKMdJ/dragonbanemap.png[/img]
+Dragonbane
+https://i.ibb.co/DzJKMdJ/dragonbanemap.png
 Deep inside the ruins, in the messy laboratory. You have to pass the magic barrier. Questing.
 
 
@@ -208,8 +208,8 @@ Deep inside the ruins, in the messy laboratory. You have to pass the magic barri
 
 
 
-[b][u][size=6]Gwaedlif[/size][/u][/b]
-[img]https://i.ibb.co/MGcgkPN/crownbreakermap.png[/img]
+Gwaedlif
+https://i.ibb.co/MGcgkPN/crownbreakermap.png
 Right inside the hideout, between the tents on high ground.
 
 
@@ -217,16 +217,16 @@ Right inside the hideout, between the tents on high ground.
 
 
 
-[u][b][size=6]Crownbreaker[/size][/b][/u]
-[img]https://i.ibb.co/JkxSDVt/witcher3-2020-11-10-12-01-56.png[/img]
+Crownbreaker
+https://i.ibb.co/JkxSDVt/witcher3-2020-11-10-12-01-56.png
 Warehouse. Upstairs.
 
 
 
 
-[b][u][size=6]
-Blooddusk[/size][/u][/b]
-[img]https://i.ibb.co/1MsqdyR/witcher3-2020-11-10-12-05-05.png[/img]
+
+Blooddusk
+https://i.ibb.co/1MsqdyR/witcher3-2020-11-10-12-05-05.png
 Near the tents. Open area.
 
 
@@ -234,8 +234,8 @@ Near the tents. Open area.
 
 
 
-[b][u][size=6]Blackdawn[/size][/u][/b]
-[img]https://i.ibb.co/jMXLDZ6/witcher3-2020-11-10-12-09-24.png[/img]
+Blackdawn
+https://i.ibb.co/jMXLDZ6/witcher3-2020-11-10-12-09-24.png
 Inside Var Attre residence. Living room. Near chimney.
 
 
@@ -243,8 +243,8 @@ Inside Var Attre residence. Living room. Near chimney.
 
 
 
-[b][u][size=6]Vulcan[/size][/u][/b]
-[img]https://i.ibb.co/BGRG5Ss/witcher3-2020-11-10-12-11-48.png[/img]
+Vulcan
+https://i.ibb.co/BGRG5Ss/witcher3-2020-11-10-12-11-48.png
 Top of the tower, near the cages.
 
 
