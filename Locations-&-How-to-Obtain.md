@@ -19,7 +19,7 @@ We hope you enjoy the journey!
 
 Sithis Armor & Hood
 
-![](https://i.ibb.co/WV1qw2k/sithisarmormap.png)
+![](https://live.staticflickr.com/65535/51321069602_e54d527542_b.jpg)
 
 Inside the tomb, right after the first wraith encounter.
 
