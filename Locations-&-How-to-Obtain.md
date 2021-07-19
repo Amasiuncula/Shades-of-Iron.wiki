@@ -227,8 +227,10 @@ Balcony. Top floor.
 
 
 
-Dragonbane
-https://i.ibb.co/DzJKMdJ/dragonbanemap.png
+### Dragonbane
+ 
+![](https://live.staticflickr.com/65535/51321136187_87d5b4ab9a_b.jpg)
+ 
 Deep inside the ruins, in the messy laboratory. You have to pass the magic barrier. Questing.
 
 
@@ -236,8 +238,10 @@ Deep inside the ruins, in the messy laboratory. You have to pass the magic barri
 
 
 
-Gwaedlif
-https://i.ibb.co/MGcgkPN/crownbreakermap.png
+### Gwaedlif
+ 
+![](https://live.staticflickr.com/65535/51322592829_7acd6ab9c7_b.jpg)
+ 
 Right inside the hideout, between the tents on high ground.
 
 
@@ -245,16 +249,20 @@ Right inside the hideout, between the tents on high ground.
 
 
 
-Crownbreaker
-https://i.ibb.co/JkxSDVt/witcher3-2020-11-10-12-01-56.png
+### Crownbreaker
+ 
+![](https://live.staticflickr.com/65535/51321139102_c0e01673ce_b.jpg)
+ 
 Warehouse. Upstairs.
 
 
 
 
 
-Blooddusk
-https://i.ibb.co/1MsqdyR/witcher3-2020-11-10-12-05-05.png
+### Blooddusk
+ 
+![](https://live.staticflickr.com/65535/51321140412_7cb925a312_b.jpg)
+ 
 Near the tents. Open area.
 
 
@@ -262,8 +270,10 @@ Near the tents. Open area.
 
 
 
-Blackdawn
-https://i.ibb.co/jMXLDZ6/witcher3-2020-11-10-12-09-24.png
+### Blackdawn
+ 
+![](https://live.staticflickr.com/65535/51321879021_1ed76081f4_b.jpg)
+ 
 Inside Var Attre residence. Living room. Near chimney.
 
 
@@ -271,8 +281,10 @@ Inside Var Attre residence. Living room. Near chimney.
 
 
 
-Vulcan
-https://i.ibb.co/BGRG5Ss/witcher3-2020-11-10-12-11-48.png
+### Vulcan
+
+![](https://live.staticflickr.com/65535/51321880571_f757df28d0_b.jpg)
+ 
 Top of the tower, near the cages.
 
 
