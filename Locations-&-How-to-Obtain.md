@@ -1,3 +1,5 @@
+# Introduction
+
 We've spent quite a lot of time, designing the progression system for Shades of Iron.
 We suggest you go through the legit way of obtaining the items: Exploration.
 There are console commands built-in, to grant you all the items upon your command.
@@ -9,15 +11,17 @@ that grants you all "Madman's Knowledge", which are used to unlock the chests.
 
 We hope you enjoy the journey!
 
-#Locations
+# Locations
 
 
-##White Orchard
+## White Orchard
 
 
 Sithis Armor
-[img]https://i.ibb.co/WV1qw2k/sithisarmormap.png[/img]
-[/u][/b][/size][/font][color=#ffff00][size=4]--Inside the tomb, right after your first wraith encounter.--[/size][/color]
+ 
+![](https://i.ibb.co/WV1qw2k/sithisarmormap.png)
+ 
+Inside the tomb, right after the first wraith encounter.
 
 
 
