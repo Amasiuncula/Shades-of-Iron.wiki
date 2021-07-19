@@ -17,11 +17,19 @@ We hope you enjoy the journey!
 ## White Orchard
 
 
-Sithis Armor & Hood
+### Sithis Armor & Hood
 
 ![](https://live.staticflickr.com/65535/51321069602_e54d527542_b.jpg)
 
 Inside the tomb, right after the first wraith encounter.
+ 
+ 
+ 
+ 
+### Sithis Blade
+![](https://live.staticflickr.com/65535/51322010298_084ff96fc3_b.jpg)
+ 
+On the ruined bridge. Can be accessed from the camp.
 
 
 
@@ -30,10 +38,7 @@ Inside the tomb, right after the first wraith encounter.
 
 
 
-[font=Verdana][size=6][u][b][u][b]----------------[/b][/u]Velen - Novigrad----------------[/b][/u][/size][/font]
-
-
-
+# Velen & Novigrad
 
 
 [b][font=Verdana][size=6][u]
@@ -172,12 +177,6 @@ Near the broken buildings.
 
 
 [font=Verdana][size=6][u][b]------White Orchard------[/b][/u][/size][/font]
-
-
-
-[size=6][u][b]Sithis Blade[/b][/u][/size]
-[img]https://i.ibb.co/fnCqHGj/witcher3-2020-11-09-17-25-40.png[/img]
---On the ruined bridge. Can be accessed from the camp.--
 
 
 
