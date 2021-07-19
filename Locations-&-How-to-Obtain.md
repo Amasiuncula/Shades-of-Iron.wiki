@@ -17,10 +17,10 @@ We hope you enjoy the journey!
 ## White Orchard
 
 
-Sithis Armor
- 
+Sithis Armor & Hood
+
 ![](https://i.ibb.co/WV1qw2k/sithisarmormap.png)
- 
+
 Inside the tomb, right after the first wraith encounter.
 
 
