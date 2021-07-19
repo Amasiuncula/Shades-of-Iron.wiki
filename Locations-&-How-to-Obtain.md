@@ -48,20 +48,23 @@ On the ruined bridge. Can be accessed from the camp.
 ![](https://live.staticflickr.com/65535/51321817061_4d18cbfc1b_b.jpg)
  
 Inside Henryk's basement.
-
-
-
-
-[font=Verdana][size=6][b][u]Master Assassin's Set[/u][/b][/size][/font]
-[img]https://i.ibb.co/tPYDFKT/ezioarmormap.png[/img]
+ 
+ 
+ 
+### Master Assassin's Set
+ 
+![](https://live.staticflickr.com/65535/51322816555_9b82ae34bb_b.jpg)
+ 
 Deep inside the ruins. Right at where the mad person is.
 
 
 
 
-[size=6][u][b]Headtaker Set[/b][/u][/size]
-[img]https://i.ibb.co/7bpt3bP/witcher3-2020-11-09-17-42-36.png[/img]
-Inside sewers, accessible from outside of the city. Behind an illusion wall.
+### Headtaker Set
+ 
+![](https://live.staticflickr.com/65535/51322818335_c59241cb7a_b.jpg)
+ 
+Inside sewers; accessible from outside of the city. Behind an illusion wall.
 
 
 
