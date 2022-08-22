@@ -136,7 +136,12 @@ Level 30-50 Elite (Late Game)
 - xsorc2
 
 
+#######v2.0 Prototypes
 
+Witcher
+- ax
+Hunter
+- ac
 
 
 
