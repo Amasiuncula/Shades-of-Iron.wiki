@@ -295,7 +295,9 @@ Top of the tower, near the cages.
 
 
 ### Ikari
+
 ![]https://i.ibb.co/hBTWshW/witcher3-2020-11-10-12-23-07.png)
+
 At the beginning of the cave. Before the drowners.
 
 
