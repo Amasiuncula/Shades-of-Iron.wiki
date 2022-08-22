@@ -292,13 +292,10 @@ Top of the tower, near the cages.
 
 
 
-[font=Verdana][size=6][u][b]-SKELLIGE-[/b][/u][/size][/font]
 
 
-
-
-[b][u][size=6]Ikari[/size][/u][/b]
-[img]https://i.ibb.co/hBTWshW/witcher3-2020-11-10-12-23-07.png[/img]
+### Ikari
+![]https://i.ibb.co/hBTWshW/witcher3-2020-11-10-12-23-07.png)
 At the beginning of the cave. Before the drowners.
 
 
