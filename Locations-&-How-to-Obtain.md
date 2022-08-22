@@ -14,7 +14,7 @@ We hope you enjoy the journey!
 # Locations
 
 
-## White Orchard
+## ------White Orchard--------
 
 
 ### Sithis Armor & Hood
@@ -39,7 +39,7 @@ On the ruined bridge. Can be accessed from the camp.
 
 
 
-# Velen & Novigrad
+# ------Velen & Novigrad-------
  
  
  
@@ -465,182 +465,102 @@ Inside the cave. Surrounded by endregae.
 
 
 
-# -------------Skellige Isles-------------
+# ------------Skellige Isles-------------
 
 
 
 
-[b][u][size=6]Bismarck Knight Set[/size][/u][/b]
-[img]https://i.ibb.co/TqVwsZ6/witcher3-2020-11-10-12-28-50.png[/img]
+### Bismarck Knight Set
+
+https://i.ibb.co/TqVwsZ6/witcher3-2020-11-10-12-28-50.png
+
 Deep inside. Before the huge painting. Near Heavenspire.
 
 
 
-Old Hunter Set
-[img]https://i.ibb.co/qkKq7Qq/witcher3-2020-11-10-16-16-54.png[/img]
+### Old Hunter Set
+
+https://i.ibb.co/qkKq7Qq/witcher3-2020-11-10-16-16-54.png
+
 Inside the cave, right at where you encounter two gargoyles.
 
 
 
 
-[size=6][b][u]Berserker's Set[/u][/b][/size]
-[img]https://i.ibb.co/sJZZdDJ/witcher3-2020-11-10-12-45-24.png[/img]
-[color=#ffff00][size=4]Deep inside the cave, accessible from the trapdoor.[/size][/color]
+### Berserker's Set
+
+https://i.ibb.co/sJZZdDJ/witcher3-2020-11-10-12-45-24.png
+
+Deep inside the cave, accessible from the trapdoor.
 
 
 
-[size=6][u][b]
-Fallen Knight Set[/b][/u][/size]
-[img]https://i.ibb.co/n1MLHPH/witcher3-2020-11-10-12-37-19.png[/img]
+
+### Fallen Knight Set
+
+https://i.ibb.co/n1MLHPH/witcher3-2020-11-10-12-37-19.png
+
 Under the settlement. Crumbling tower, hallway, then the balcony. Can not be accessed from the waters.
 
 
 
 
-[b][size=6]Faraam Warlord Set[/size][/b]
-[img]https://i.ibb.co/1T42fby/witcher3-2020-11-10-16-20-45.png[/img]
+### Faraam Warlord Set
+
+https://i.ibb.co/1T42fby/witcher3-2020-11-10-16-20-45.png
+
 Deep inside the cave.
 
 
 
-[b][u][size=6]Stalker's Set[/size][/u][/b]
-[img]https://i.ibb.co/sJPKvVT/undertakerarmormap.png[/img]
+### Stalker's Set
+
+https://i.ibb.co/sJPKvVT/undertakerarmormap.png
+
 Near the broken buildings.
 
 
 
-[b][u][font=Verdana][size=6]------------Tir Na Lia------------[/size][/font][/u][/b]
+# ------------Tir Na Lia------------
 
 
 
 
-[b][u][size=6]Realmdrifter Knight Set[/size][/u][/b]
-[img]https://i.ibb.co/CmgJyVx/witcher3-2020-11-10-16-42-26.png[/img]
-[color=#ffff00][size=3]Located in front of the statue.[/size][/color]
+Realmdrifter Knight Set
+
+https://i.ibb.co/CmgJyVx/witcher3-2020-11-10-16-42-26.png
+
+In front of the statue. Right before outdoors.
 
 
 
-[size=6][b][u]
-[b][u]                                          [/u][/b]WEAPONS                                          
-[/u][/b][/size]
+### Frostmourne
 
+https://i.ibb.co/JxJY0Qc/witcher3-2020-11-10-16-38-53.png
 
-[font=Verdana][size=6][u][b]------White Orchard------[/b][/u][/size][/font]
-
-
-
-
-
-
-[font=Verdana][size=6][b][u]-----VELEN & NOVIGRAD-----[/u][/b][/size][/font]
-
-
-
-
-
-
-[b][u][font=Verdana][size=6]ISLE OF MISTS & FROZEN WORLD & KAER MORHEN[/size][/font][/u][/b]
-
-
-
-
-[b][u][size=6]Flameborn[/size][/u][/b]
-[img]https://i.ibb.co/bLjRZzT/witcher3-2020-11-10-16-35-39.png[/img]
-Kaer Morhen - Inside the cave.
-
-
-
-
-[b][u][size=6]Frostmourne[/size][/u][/b]
-[img]https://i.ibb.co/JxJY0Qc/witcher3-2020-11-10-16-38-53.png[/img]
 Frozen World - Proceed normally. You will encounter this.
 
 
 
 
-[b][u][size=6]Realmdrifter Blade[/size][/u][/b]
-[img]https://i.ibb.co/t4gNZCt/witcher3-2020-11-10-16-45-05.png[/img]
+# -------Kaer Morhen-------
+
+
+
+### Flameborn
+
+https://i.ibb.co/bLjRZzT/witcher3-2020-11-10-16-35-39.png
+
+Inside the cave.
+
+
+
+
+# ------Isle of Mists-------
+
+### Realmdrifter Blade
+
+https://i.ibb.co/t4gNZCt/witcher3-2020-11-10-16-45-05.png
+
 Isle of Mists - Located at the top of the lighthouse.
 
-[/spoiler]
-
-
-
-[b][u][font=Verdana][size=6]CONSOLE COMMANDS[/size][/font][/u][/b]
-
-[b][size=4]These give you everything.
-Do not use if you want to play by the rules!
-
-[/size][/b]
-
-[size=4]
-You [b]DO NOT[/b] need to use [i]additem()[/i] for these.
-
-Just open the console and type in for example:
-
-[b][color=#00ff00]shades_keys[/color][/b]
-
-and not
-
-[b][color=#ff0000]additem('shades_keys')[/color][/b][/size]
-
-
-
-
-
-
-
-[size=4]All key items (Madman's Knowledge):[/size]
-[size=4]shades_keys[/size]
-
-
-
-
-[b][u][size=5]Armour for male characters:[/size][/u][/b]
-
-
-[size=4][u]Level 1 - Intact[/u][/size]
-[size=4]shades_male_armor_intact[/size]
-
-[size=4][u]Level 2 - Flawless[/u][/size]
-[size=4]shades_male_armor_flawless[/size]
-
-[size=4][u]Level 3 - Radiant[/u][/size]
-[size=4]shades_male_armor_radiant[/size]
-
-
-
-
-[size=4][b][u]Armour for female characters (Geralt Doppler Reborn required):[/u][/b][/size]
-
-
-[size=4][u]Level 1 - Intact[/u][/size]
-[size=4]shades_female_armor_intact[/size]
-
-[size=4][u]Level 2 - Flawless[/u][/size]
-[size=4]shades_female_armor_flawless[/size]
-
-[size=4][u]Level 3 - Radiant[/u][/size]
-[size=4]shades_female_armor_radiant[/size]
-
-
-
-[b][u][size=5]All weapons:[/size][/u][/b]
-
-[size=4]Level 1 - Intact[/size]
-[size=4]shades_weapons_intact[/size]
-
-[size=4]Level 2 - Flawless[/size]
-[size=4]shades_weapons_flawless[/size]
-
-[size=4]Level 3 - Radiant[/size]
-[size=4]shades_weapons_radiant[/size]
-
-
-[size=3]For individual item names, go to your "mods" folder. Open "modShadesItems". Inside local scripts, there is a list of all the items.
-Find the desired item's name, and then simply write it into the console.
-For example: "additem('Shades Realmdrifter Armor')"
-This command will grant you the chestpiece of Realmdrifter set.[/size]
-
-
-[font=Times New Roman][size=6][b][i]Have fun![/i][/b][/size][/font][/center]
