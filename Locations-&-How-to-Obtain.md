@@ -296,7 +296,7 @@ Top of the tower, near the cages.
 
 ### Ikari
 
-![]https://i.ibb.co/hBTWshW/witcher3-2020-11-10-12-23-07.png)
+https://i.ibb.co/hBTWshW/witcher3-2020-11-10-12-23-07.png
 
 At the beginning of the cave. Before the drowners.
 
@@ -305,30 +305,38 @@ At the beginning of the cave. Before the drowners.
 
 
 
-[b][u][size=6]Realmdrifter Divider[/size][/u][/b]
-[img]https://i.ibb.co/8K4Xs5R/realmdrifterdividermap.png[/img]
+### Realmdrifter Divider
+
+https://i.ibb.co/8K4Xs5R/realmdrifterdividermap.png
+
 Behind the illusory wall, inside the cave. Near the place of power. Open area.
 
 
 
 
 
-[b][u][size=6]Pridefall[/size][/u][/b]
-[img]https://i.ibb.co/1XVkg4y/witcher3-2020-11-10-12-51-55.png[/img]
+### Pridefall
+
+https://i.ibb.co/1XVkg4y/witcher3-2020-11-10-12-51-55.png
+
 Near the candles, inside the cave.
 
 
 
-[b][u][size=6]Rakuyo[/size][/u][/b]
-[img]https://i.ibb.co/SQg4ZLq/witcher3-2020-11-10-13-08-01.png[/img]
+### Rakuyo
+
+https://i.ibb.co/SQg4ZLq/witcher3-2020-11-10-13-08-01.png
+
 Inside the cave which resembles Fishing Hamlet's well of sharks from Bloodborne.
 
 
 
 
 
-[b][u][size=6]Lionhunter[/size][/u][/b]
-[img]https://i.ibb.co/Zxtb9Xf/witcher3-2020-11-10-13-22-01.png[/img]
+### Lionhunter
+
+https://i.ibb.co/Zxtb9Xf/witcher3-2020-11-10-13-22-01.png
+
 Inside the building. Near the long ruined feast table.
 
 
@@ -336,8 +344,10 @@ Inside the building. Near the long ruined feast table.
 
 
 
-[b][u][size=6]Zerrikanian Dagger[/size][/u][/b]
-[img]https://i.ibb.co/HTTBCwL/witcher3-2020-11-10-13-24-18.png[/img]
+### Zerrikanian Dagger
+
+https://i.ibb.co/HTTBCwL/witcher3-2020-11-10-13-24-18.png
+
 Inside this particular house.
 
 
@@ -345,53 +355,66 @@ Inside this particular house.
 
 
 
-[b][u][size=6]Hellspire[/size][/u][/b]
-[img]https://i.ibb.co/txrYVk7/hellspiremap.png[/img]
+### Hellspire
+
+https://i.ibb.co/txrYVk7/hellspiremap.png
+
 Basement of the house. Blood dripping nearby.
 
 
 
 
-[u][b][size=6]Heavenspire[/size][/b][/u]
-[img]https://i.ibb.co/TqVwsZ6/witcher3-2020-11-10-12-28-50.png[/img]
+### Heavenspire
+
+https://i.ibb.co/TqVwsZ6/witcher3-2020-11-10-12-28-50.png
+
 Deep inside. Before the huge painting. Near Bismarck set.
 
 
 
-[b][u][size=6]Haoma[/size][/u][/b]
-[img]https://i.ibb.co/4ty0649/haomamap.png[/img]
+### Haoma
+
+https://i.ibb.co/4ty0649/haomamap.png
+
 Inside the cave. Deep deep inside.
 
 
 
 
 
-[b][u][size=6]Gorgonslayer[/size][/u][/b]
-[img]https://i.ibb.co/Cw0XrQM/gorgonslayermap.png[/img]
-[img]https://i.ibb.co/YNr24jK/witcher3-2020-11-10-13-39-26.png[/img]
--
+### Gorgonslayer
+
+https://i.ibb.co/Cw0XrQM/gorgonslayermap.png
+https://i.ibb.co/YNr24jK/witcher3-2020-11-10-13-39-26.png
 
 
 
 
-[b][u][size=6]Doomblade[/size][/u][/b]
-[img]https://i.ibb.co/Rp7gHVS/doomblademap.png[/img]
+
+### Doomblade
+
+https://i.ibb.co/Rp7gHVS/doomblademap.png
+
 Underground. Part of "nekkur" contract.
 
 
 
 
 
-[b][u][size=6]Aquila[/size][/u][/b]
-[img]https://i.ibb.co/PhcLRm5/eagleswordmap.png[/img]
+### Aquila
+
+https://i.ibb.co/PhcLRm5/eagleswordmap.png
+
 On the boulder.
 
 
 
 
 
-[b][u][size=6]Claymore[/size][/u][/b]
-[img]https://i.ibb.co/7Cc8SVW/witcher3-2020-11-10-12-18-28.png[/img]
+### Claymore
+
+https://i.ibb.co/7Cc8SVW/witcher3-2020-11-10-12-18-28.png
+
 Right on the tilted shipwreck. Where you land on Skellige for the first time.
 
 
@@ -399,41 +422,50 @@ Right on the tilted shipwreck. Where you land on Skellige for the first time.
 
 
 
-[b][u][size=6]Bloodshot
-[img]https://i.ibb.co/Gsy8DcC/witcher3-2020-11-10-14-05-06.png[/img]
-[/size][/u][/b]Inside the boss fight arena. Open area.
+### Bloodshot
+
+https://i.ibb.co/Gsy8DcC/witcher3-2020-11-10-14-05-06.png
+
+Inside the boss fight arena. Open area.
 
 
 
+### Beastcutter
 
-[b][u][size=6]Beastcutter[/size][/u][/b]
-[img]https://i.ibb.co/47dJ58t/witcher3-2020-11-10-16-23-32.png[/img]
+https://i.ibb.co/47dJ58t/witcher3-2020-11-10-16-23-32.png
+
 Inside a house. On a platform.
 
 
 
 
-[b][u][size=6]Ares[/size][/u][/b]
-[img]https://i.ibb.co/3hd0QJd/witcher3-2020-11-10-16-26-12.png[/img]
+### Ares
+
+https://i.ibb.co/3hd0QJd/witcher3-2020-11-10-16-26-12.png
+
 Inside the shipwreck.
 
 
 
-[b][u][size=6]Sinner[/size][/u][/b]
-[img]https://i.ibb.co/jJFBcjR/witcher3-2020-11-10-16-28-37.png[/img]
+### Sinner
+
+https://i.ibb.co/jJFBcjR/witcher3-2020-11-10-16-28-37.png
+
 Inside the cave. Nearby the candles.
 
 
 
-[b][u][size=6]Voidblade[/size][/u][/b]
-[img]https://i.ibb.co/RHJ4PQ2/witcher3-2020-11-10-16-32-10.png[/img]
-Inside the cave. Surrounded by endrega.
+### Voidblade
+
+https://i.ibb.co/RHJ4PQ2/witcher3-2020-11-10-16-32-10.png
+
+Inside the cave. Surrounded by endregae.
 
 
 
 
 
-[u][b][font=Verdana][size=6]-------------Skellige Isles-------------[/size][/font][/b][/u]
+# -------------Skellige Isles-------------
 
 
 
