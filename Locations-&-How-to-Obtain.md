@@ -3,11 +3,10 @@
 We've spent quite a lot of time, designing the progression system for Shades of Iron.
 We suggest you go through the legit way of obtaining the items: Exploration.
 There are console commands built-in, to grant you all the items upon your command.
-The console commands are at the very bottom of the list.
+The console commands are written in Releases section.
 
 We prefer you a fresh start. This way, you will get all the keys for the chests.
-If you don't want to start a new game just for the keys, check the command below the list
-that grants you all "Madman's Knowledge", which are used to unlock the chests.
+If you don't want to start a new game just for the keys, you can type in "shades2_keys" (or "shades_keys" for 1.0) to the console. This grants you all "Madman's Knowledge", which are keys used to unlock the chests.
 
 We hope you enjoy the journey!
 
@@ -563,4 +562,5 @@ Inside the cave.
 https://i.ibb.co/t4gNZCt/witcher3-2020-11-10-16-45-05.png
 
 Isle of Mists - Located at the top of the lighthouse.
+
 
