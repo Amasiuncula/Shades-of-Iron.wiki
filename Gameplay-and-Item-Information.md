@@ -1,4 +1,4 @@
-####### Armor Effects
+# Armor Effects
 Chest armor causes the effects. You do not need to wear the entire set.
 
 Crow feathered set & Yahar'gul set & Blood hunter set & Old hunter set & (f)Bloodmaiden set & (f)Dancer set 
@@ -13,7 +13,7 @@ suffer vampirism health drain
 Bloodmaiden set & Headtaker set & Old hunter set & Blood hunter set
 carry more munitions and potions
 
-##### Weapons
+# Weapons
 
 Guandao, Pridefall, Realmdrifter Divider, Oblivion, Sinner, Beastcutter, Hellspire, Blackdawn
 Has increased attack reach.
